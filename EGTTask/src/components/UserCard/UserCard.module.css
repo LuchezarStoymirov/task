@@ -1,0 +1,60 @@
+.main {
+  width: 600px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  box-shadow: var(--box-shadow);
+  border-radius: var(--border-radius);
+  background: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+  font-weight: bold;
+}
+
+.name {
+  font-size: 16px;
+}
+
+.controlGroup {
+  display: flex;
+  flex-direction: row;
+ align-items: center;
+  gap: 10px;
+}
+
+.form {
+  padding: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.labelField {
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+    background-color: var(--input-background-color);
+    color: inherit;
+    border-radius: var(--border-radius);
+    padding: 5px 10px;
+    outline: none;
+    border: none;
+}
+
+.fullWidth {
+  grid-column: span 2;
+}
+
+.buttonRow {
+  grid-column: span 2;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

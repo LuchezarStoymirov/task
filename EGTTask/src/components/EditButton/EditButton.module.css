@@ -1,0 +1,26 @@
+.main {
+  border: 2px solid white;
+  border-radius: var(--border-radius);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 30px;
+  cursor: pointer;
+  background-color: var(--btn-background-color-blue);
+  outline: none;
+}
+
+.icon {
+  width: 30px;
+  height: 20px;
+  color: white;
+}
+
+.main:hover {
+  border: 2px solid var(--btn-background-color-blue);
+}
+
+.main:focus {
+  outline: none;
+}

@@ -1,0 +1,41 @@
+.main {
+  width: 600px;
+  height: 430px;
+  box-sizing: border-box;
+  padding: 10px;
+  box-shadow: var(--box-shadow);
+  border-radius: var(--border-radius);
+  background: #fff;
+}
+
+.form {
+  padding: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.userIcon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.buttonRow {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}

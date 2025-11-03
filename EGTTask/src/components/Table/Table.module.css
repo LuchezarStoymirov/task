@@ -1,0 +1,87 @@
+.main {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  margin: 0 auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table thead {
+  background-color: #f9fafb;
+}
+
+.table th,
+.table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table th {
+  font-weight: 600;
+  color: #333;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+.statusCell {
+  cursor: pointer;
+  text-align: center;
+  font-size: 20px;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.statusCell:hover {
+  transform: scale(1.2);
+}
+
+.pagination {
+  text-align: center;
+  padding: 12px;
+  border-top: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+}
+
+.pagination button {
+  margin: 0 4px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background-color: var(--btn-background-color-blue);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.pagination button:disabled {
+  background-color: #a0c5f2;
+  cursor: not-allowed;
+}
+
+.statusIcon {
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.statusIcon.completed {
+  background-color: var(--icon-green);
+}
+
+.statusIcon.notCompleted {
+  background-color: var(--icon-red);
+}

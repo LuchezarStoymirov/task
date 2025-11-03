@@ -1,0 +1,35 @@
+.main {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border: none;
+  outline: none;
+}
+
+.submit {
+  background-color: var(--btn-background-color-blue);
+  color: white;
+}
+
+.submit:disabled {
+  background-color: #a0c5f2;
+  cursor: not-allowed;
+}
+
+.cancel {
+  background-color: transparent;
+  color: var(--btn-background-color-blue);
+  border: 1px solid transparent;
+}
+
+.cancel:hover {
+    border: 1px solid var(--btn-background-color-blue);
+}
+
+.cancel:disabled {
+  color: #a0c5f2;
+  cursor: not-allowed;
+}

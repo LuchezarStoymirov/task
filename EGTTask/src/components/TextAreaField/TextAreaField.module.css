@@ -1,0 +1,60 @@
+.fieldWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+}
+
+.label {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.textarea {
+  background-color: var(--input-background-color);
+  color: inherit;
+  border-radius: var(--border-radius);
+  padding: 5px 10px;
+  outline: none;
+  border: none;
+  transition: border-color 0.2s ease;
+  resize: none;
+  min-width: 240px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.viewOnly {
+  background-color: transparent;
+  cursor: default;
+}
+
+.invalid {
+  border: 1px solid red;
+  background-color: #ffecec;
+}
+
+.error {
+  position: absolute;
+  bottom: 65%;
+  left: 50%;
+  background-color: #f44336;
+  color: white;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  z-index: 5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.error::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 10px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: #f44336 transparent transparent transparent;
+}
